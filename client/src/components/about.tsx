@@ -10,19 +10,19 @@ const features = [
 
 export default function About() {
   return (
-    <section id="about" className="py-24 bg-background">
-      <div className="container mx-auto px-6">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+    <section id="about" className="py-16 md:py-24 bg-background">
+      <div className="container mx-auto px-4 sm:px-6">
+        <div className="grid lg:grid-cols-2 gap-8 md:gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold font-heading mb-6 leading-tight">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-heading mb-6 leading-tight">
               We build software that <br/>
               <span className="text-primary">means business.</span>
             </h2>
-            <div className="space-y-6 text-lg text-muted-foreground">
+            <div className="space-y-4 md:space-y-6 text-base md:text-lg text-muted-foreground">
               <p>
                 Nexus AI isn't just another dev shop. We are a technical partner for founders and enterprises who need to move fast without breaking things.
               </p>

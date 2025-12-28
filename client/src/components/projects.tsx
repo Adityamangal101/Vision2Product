@@ -32,23 +32,23 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="work" className="py-24 bg-secondary/20">
-      <div className="container mx-auto px-6">
+    <section id="work" className="py-16 md:py-24 bg-secondary/20">
+      <div className="container mx-auto px-4 sm:px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="flex justify-between items-end mb-16"
+          className="flex justify-between items-end mb-12 md:mb-16"
         >
           <div>
-            <h2 className="text-4xl font-bold font-heading mb-4">Selected Work</h2>
-            <p className="text-muted-foreground text-lg max-w-xl">
+            <h2 className="text-3xl sm:text-4xl font-bold font-heading mb-4">Selected Work</h2>
+            <p className="text-muted-foreground text-base md:text-lg max-w-xl">
               Real-world applications solving complex problems with AI.
             </p>
           </div>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {projects.map((project, index) => (
             <motion.div
               key={index}

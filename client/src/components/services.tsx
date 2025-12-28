@@ -27,21 +27,21 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="py-24 bg-background relative overflow-hidden">
-      <div className="container mx-auto px-6 relative z-10">
+    <section id="services" className="py-16 md:py-24 bg-background relative overflow-hidden">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center max-w-2xl mx-auto mb-16"
+          className="text-center max-w-2xl mx-auto mb-12 md:mb-16"
         >
-          <h2 className="text-4xl font-bold font-heading mb-4">Our Expertise</h2>
-          <p className="text-muted-foreground text-lg">
+          <h2 className="text-3xl sm:text-4xl font-bold font-heading mb-4">Our Expertise</h2>
+          <p className="text-muted-foreground text-base md:text-lg">
             We combine engineering excellence with AI capabilities to build software that defines the future.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
           {services.map((service, index) => (
             <motion.div
               key={index}

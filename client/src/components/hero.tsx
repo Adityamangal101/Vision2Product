@@ -9,7 +9,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <section className="relative min-h-screen flex items-center pt-20 md:pt-24 overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -20,37 +20,52 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/80 to-background" />
       </div>
 
-      <div className="container mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10 grid lg:grid-cols-2 gap-8 md:gap-12 items-center py-12 md:py-0">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="max-w-3xl"
         >
-          <div className="inline-block px-4 py-2 rounded-full border border-primary/20 bg-primary/10 text-primary text-sm font-medium mb-6">
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6 }}
+            className="inline-block px-3 py-1.5 md:px-4 md:py-2 rounded-full border border-primary/20 bg-primary/10 text-primary text-xs md:text-sm font-medium mb-4 md:mb-6"
+          >
             AI SaaS Development Agency
-          </div>
-          <h1 className="text-5xl md:text-7xl font-bold font-heading leading-tight mb-6">
+          </motion.div>
+          <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold font-heading leading-tight mb-4 md:mb-6">
             We Build <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-600">AI-Powered</span> SaaS Products
           </h1>
-          <p className="text-xl text-muted-foreground mb-8 leading-relaxed max-w-xl">
+          <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-6 md:mb-8 leading-relaxed max-w-xl">
             From initial idea to scalable production application. We help founders and businesses launch intelligent software that solves real problems.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button 
-              onClick={scrollToContact}
-              className="bg-primary hover:bg-primary/90 px-6 py-2"
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
             >
-              Start Your Project
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Button>
-            <Button 
-              variant="outline" 
-              className="border-white/10 hover:bg-white/5 px-6 py-2"
-              onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })}
+              <Button 
+                onClick={scrollToContact}
+                className="w-full sm:w-auto bg-primary hover:bg-primary/90 px-6 py-2 text-sm md:text-base"
+              >
+                Start Your Project
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
+            </motion.div>
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
             >
-              View Our Work
-            </Button>
+              <Button 
+                variant="outline" 
+                className="w-full sm:w-auto border-white/10 hover:bg-white/5 px-6 py-2 text-sm md:text-base"
+                onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })}
+              >
+                View Our Work
+              </Button>
+            </motion.div>
           </div>
         </motion.div>
 

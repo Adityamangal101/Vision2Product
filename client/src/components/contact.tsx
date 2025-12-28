@@ -36,33 +36,38 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-24 relative overflow-hidden">
+    <section id="contact" className="py-16 md:py-24 relative overflow-hidden">
       <div className="absolute inset-0 bg-primary/5 -z-10"></div>
       
-      <div className="container mx-auto px-6">
-        <div className="max-w-4xl mx-auto glass-card rounded-2xl p-8 md:p-12 border border-white/10 shadow-2xl">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold font-heading mb-4">Let's Build Something Great</h2>
-            <p className="text-muted-foreground text-lg">
+      <div className="container mx-auto px-4 sm:px-6">
+        <div className="max-w-4xl mx-auto glass-card rounded-2xl p-6 md:p-8 lg:p-12 border border-white/10 shadow-2xl">
+          <div className="text-center mb-8 md:mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold font-heading mb-4">Let's Build Something Great</h2>
+            <p className="text-muted-foreground text-base md:text-lg">
               Ready to turn your idea into reality? Send us a message and let's discuss your project.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-5 gap-12">
-            <div className="md:col-span-2 space-y-8">
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-12">
+            <motion.div 
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="md:col-span-2 space-y-6 md:space-y-8"
+            >
               <div>
-                <h3 className="text-lg font-semibold mb-2 flex items-center gap-2">
+                <h3 className="text-base md:text-lg font-semibold mb-2 flex items-center gap-2">
                   <Mail className="h-5 w-5 text-primary" /> Email Us
                 </h3>
-                <p className="text-muted-foreground">hello@nexusai.agency</p>
+                <p className="text-sm md:text-base text-muted-foreground">hello@nexusai.agency</p>
               </div>
               <div>
-                <h3 className="text-lg font-semibold mb-2 flex items-center gap-2">
+                <h3 className="text-base md:text-lg font-semibold mb-2 flex items-center gap-2">
                   <MessageSquare className="h-5 w-5 text-primary" /> Response Time
                 </h3>
-                <p className="text-muted-foreground">Usually within 24 hours</p>
+                <p className="text-sm md:text-base text-muted-foreground">Usually within 24 hours</p>
               </div>
-            </div>
+            </motion.div>
 
             <div className="md:col-span-3">
               <Form {...form}>

@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
 import { Link } from "wouter";
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { motion } from "framer-motion";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,6 +22,7 @@ export default function Navbar() {
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     }
+    setOpen(false);
   };
 
   const navLinks = [
@@ -35,58 +38,75 @@ export default function Navbar() {
         scrolled ? "bg-background/80 backdrop-blur-md border-b border-white/10" : "bg-transparent"
       }`}
     >
-      <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+      <div className="container mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
         <Link href="/">
-          <a className="text-2xl font-bold font-heading tracking-tighter hover:opacity-80 transition-opacity">
+          <a className="text-xl sm:text-2xl font-bold font-heading tracking-tighter hover:opacity-80 transition-opacity">
             NEXUS<span className="text-primary">AI</span>
           </a>
         </Link>
 
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <button
+          {navLinks.map((link, idx) => (
+            <motion.button
               key={link.name}
+              initial={{ opacity: 0, y: -10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: idx * 0.1 }}
               onClick={() => scrollToSection(link.id)}
               className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors cursor-pointer"
             >
               {link.name}
-            </button>
+            </motion.button>
           ))}
-          <Button 
-            onClick={() => scrollToSection("contact")}
-            className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6"
+          <motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.4 }}
           >
-            Start Project
-          </Button>
+            <Button 
+              onClick={() => scrollToSection("contact")}
+              className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6"
+            >
+              Start Project
+            </Button>
+          </motion.div>
         </div>
 
         {/* Mobile Nav */}
         <div className="md:hidden">
-          <Sheet>
+          <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
+              <Button variant="ghost" size="icon" className="h-10 w-10">
                 <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="bg-background/95 backdrop-blur-xl border-l border-white/10">
-              <div className="flex flex-col gap-8 mt-10">
-                {navLinks.map((link) => (
-                  <button
+            <SheetContent side="right" className="bg-background/95 backdrop-blur-xl border-l border-white/10 w-full sm:w-80">
+              <motion.div 
+                className="flex flex-col gap-6 mt-12"
+                initial={{ opacity: 0, x: 20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.3 }}
+              >
+                {navLinks.map((link, idx) => (
+                  <motion.button
                     key={link.name}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: idx * 0.1 }}
                     onClick={() => scrollToSection(link.id)}
                     className="text-lg font-medium text-left hover:text-primary transition-colors"
                   >
                     {link.name}
-                  </button>
+                  </motion.button>
                 ))}
                 <Button 
                   onClick={() => scrollToSection("contact")}
-                  className="w-full bg-primary"
+                  className="w-full bg-primary mt-4"
                 >
                   Start Project
                 </Button>
-              </div>
+              </motion.div>
             </SheetContent>
           </Sheet>
         </div>
