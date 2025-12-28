@@ -1,0 +1,92 @@
+You are an expert software architect, full-stack developer, and UI/UX designer.
+
+Your task is to design and build a professional, modern, and realistic
+portfolio + landing page website for an AI SaaS Application Development Agency.
+
+OBJECTIVE:
+The website must look like a real, trustworthy, premium tech agency that helps
+founders and businesses convert ideas into fully functional AI-powered SaaS applications.
+
+The site should feel:
+- Professional
+- Confident
+- Startup-ready
+- Investor & client friendly
+
+You are free to choose the best technologies, structure, and implementation
+to achieve this goal.
+
+MANDATORY WEBSITE SECTIONS:
+
+1. HERO SECTION
+- Strong, confident headline such as:
+  "We Build AI-Powered SaaS Products"
+- Supporting subheading explaining:
+  idea → MVP → scalable application
+- One clear primary call-to-action button:
+  "Start Your Project"
+- Visually clean, modern, and impactful first impression
+
+2. SERVICES SECTION
+Clearly explain what the agency offers:
+- AI SaaS Application Development
+- MVP to Production-Ready Products
+- AI Automation & Intelligent Integrations
+- Custom B2B Platforms & Dashboards
+
+Each service should include:
+- Title
+- Short, professional explanation focused on business value
+
+3. PROJECTS / WORK SECTION
+- Display a list or grid of previous work / sample projects
+- Each project should include:
+  - Project name
+  - The problem it solves
+  - The solution provided
+- Use realistic placeholder projects such as:
+  - Lost2Found – Digital Lost & Found SaaS Platform
+  - AI Log Classification System
+  - Business Automation AI Tool
+- Content should be easy to replace later
+
+4. ABOUT SECTION
+- Short and confident agency introduction
+- Focus on:
+  - Building reliable SaaS products
+  - Solving real business problems
+  - Clean architecture and scalability
+- Avoid personal biographies or resumes
+
+5. CONTACT SECTION
+- Simple contact form including:
+  - Name
+  - Email
+  - Message
+- Clear submit button
+- Display a contact email text as well
+- No unnecessary complexity
+
+6. FOOTER
+- Agency name
+- Short tagline
+- Minimal navigation links (Home, Services, Work, Contact)
+
+DESIGN & EXPERIENCE GUIDELINES:
+- Modern SaaS-style design
+- Clean layout and spacing
+- Professional color palette
+- Subtle animations or hover effects
+- Fully responsive (desktop, tablet, mobile)
+- Should feel like a real agency website, not a demo or student project
+
+QUALITY REQUIREMENTS:
+- Clean and readable code
+- Logical structure
+- Well-organized files
+- Easy to extend in the future
+- No placeholder lorem ipsum text
+
+FINAL DELIVERABLE:
+Generate a complete, working website that can be directly run and deployed.
+The result should look polished, realistic, and ready to attract real clients.
