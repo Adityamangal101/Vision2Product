@@ -41,7 +41,7 @@ export default function Navbar() {
       <div className="container mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
         <Link href="/">
           <a className="text-xl sm:text-2xl font-bold font-heading tracking-tighter hover:opacity-80 transition-opacity">
-            NEXUS<span className="text-primary">AI</span>
+            Vision<span className="text-primary">2</span>Product
           </a>
         </Link>
 

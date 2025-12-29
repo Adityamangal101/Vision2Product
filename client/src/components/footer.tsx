@@ -26,7 +26,7 @@ export default function Footer() {
             className="lg:col-span-1"
           >
             <h3 className="text-xl sm:text-2xl font-bold font-heading tracking-tighter mb-3">
-              NEXUS<span className="text-primary">AI</span>
+              Vision<span className="text-primary">2</span>Product
             </h3>
             <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed mb-6">
               Transforming ideas into intelligent, scalable SaaS solutions for the modern web.
@@ -88,7 +88,7 @@ export default function Footer() {
             <ul className="space-y-3 md:space-y-4">
               <li className="flex items-start gap-2 sm:gap-3">
                 <Mail className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                <a href="mailto:hello@nexusai.agency" className="text-xs sm:text-sm text-muted-foreground hover:text-primary transition-colors break-all">hello@nexusai.agency</a>
+                <a href="mailto:hello@vision2product.com" className="text-xs sm:text-sm text-muted-foreground hover:text-primary transition-colors break-all">hello@vision2product.com</a>
               </li>
               <li className="flex items-start gap-2 sm:gap-3">
                 <Phone className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
@@ -106,7 +106,7 @@ export default function Footer() {
         <div className="border-t border-white/5 pt-8 md:pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 sm:gap-6 text-center sm:text-left">
             <div className="text-xs text-muted-foreground">
-              © {new Date().getFullYear()} Nexus AI Agency. All rights reserved.
+              © {new Date().getFullYear()} Vision2Product. All rights reserved.
             </div>
             
             <div className="flex flex-wrap justify-center sm:justify-end gap-4 sm:gap-6">

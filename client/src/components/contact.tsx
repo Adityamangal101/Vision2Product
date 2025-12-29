@@ -59,7 +59,7 @@ export default function Contact() {
                 <h3 className="text-base md:text-lg font-semibold mb-2 flex items-center gap-2">
                   <Mail className="h-5 w-5 text-primary" /> Email Us
                 </h3>
-                <p className="text-sm md:text-base text-muted-foreground">hello@nexusai.agency</p>
+                <p className="text-sm md:text-base text-muted-foreground">hello@vision2product.com</p>
               </div>
               <div>
                 <h3 className="text-base md:text-lg font-semibold mb-2 flex items-center gap-2">
