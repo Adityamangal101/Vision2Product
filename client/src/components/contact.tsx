@@ -7,7 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, MessageSquare, Send } from "lucide-react";
+import { Mail, MessageSquare, Send, Phone } from "lucide-react";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -63,9 +63,9 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="text-base md:text-lg font-semibold mb-2 flex items-center gap-2">
-                  <MessageSquare className="h-5 w-5 text-primary" /> Response Time
+                  <Phone className="h-5 w-5 text-primary" /> Phone
                 </h3>
-                <p className="text-sm md:text-base text-muted-foreground">Usually within 24 hours</p>
+                <p className="text-sm md:text-base text-muted-foreground">+91 9893199683</p>
               </div>
             </motion.div>
 

@@ -92,11 +92,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2 sm:gap-3">
                 <Phone className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                <a href="tel:+1234567890" className="text-xs sm:text-sm text-muted-foreground hover:text-primary transition-colors">+1 (234) 567-890</a>
+                <a href="tel:+919893199683" className="text-xs sm:text-sm text-muted-foreground hover:text-primary transition-colors">+91 9893199683</a>
               </li>
               <li className="flex items-start gap-2 sm:gap-3">
                 <MapPin className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                <span className="text-xs sm:text-sm text-muted-foreground">San Francisco, CA</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">Indore, Madhya Pradesh</span>
               </li>
             </ul>
           </motion.div>
