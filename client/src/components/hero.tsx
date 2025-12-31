@@ -72,7 +72,7 @@ export default function Hero() {
         {/* Animated Right Side - Interactive AI Visualization */}
         <motion.div
           initial={{ opacity: 0, x: 40 }}
-          animate={{ opacity: 1, x: 0 }}
+          animate={{ opacity: 2, x: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
           className="hidden lg:flex items-center justify-center relative h-[500px]"
         >
@@ -81,7 +81,7 @@ export default function Hero() {
             {/* Main floating element */}
             <motion.div
               animate={{ 
-                y: [0, -20, 0],
+                y: [0, -50, 0],
               }}
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
               className="absolute top-0 right-0 w-72 h-80 rounded-3xl overflow-hidden glass-card border border-primary/20 shadow-2xl"
